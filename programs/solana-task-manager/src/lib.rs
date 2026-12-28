@@ -15,14 +15,6 @@ declare_id!("5LGPifnzWuU9bqMezaUdYR6AtGJ2ZZAQDV4q891R7Mxi");
 pub mod solana_task_manager {
     use super::*;
 
-    pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
-        crate::instructions::initialize::handle_initialize(ctx)
-    }
-
-    pub fn increment(ctx: Context<Increment>) -> Result<()> {
-        crate::instructions::increment::handle_increment(ctx)
-    }
-
     pub fn initialize_user(ctx: Context<InitializeUser>) -> Result<()> {
         crate::instructions::initialize_user::handle_initialize_user(ctx)
     }
